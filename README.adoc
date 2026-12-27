@@ -1,5 +1,10 @@
 = Relm
 
+----
+This project is not maintained anymore.
+Please check out https://github.com/Relm4/Relm4[relm4] for an alternative that also supports gtk4.
+----
+
 Asynchronous, GTK+-based, GUI library, inspired by Elm, written in Rust.
 
 *This library is in beta stage: it has not been thoroughly tested and its API may change at any time.*
